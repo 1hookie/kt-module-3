@@ -1,0 +1,10 @@
+#Wed Nov 25 23:41:34 MSK 2026
+base.2=/Users/stepgrisin/Downloads/KotlinModule3/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/13/classes.dex
+path.2=13/classes.dex
+base.1=/Users/stepgrisin/Downloads/KotlinModule3/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.1=0/classes.dex
+base.0=/Users/stepgrisin/Downloads/KotlinModule3/app/build/intermediates/dex/debugAndroidTest/mergeExtDexDebugAndroidTest/classes.dex
+renamed.2=classes3.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

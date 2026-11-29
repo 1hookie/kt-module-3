@@ -1,0 +1,265 @@
+11-25 23:41:51.786  6008  6026 I TestRunner: started: checkboxTogglesStatus(com.example.todolist.TodoUiTest)
+11-25 23:41:51.793  6008  6026 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@487d576]
+11-25 23:41:51.796  6008  6026 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-25 23:41:51.801   669  2014 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@be6bc2f5 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-25 23:41:51.825  6008  6013 W xample.todolist: Cleared Reference was only reachable from finalizer (only reported once)
+11-25 23:41:51.976   985  1056 I ndroid.systemui: AssetManager2(0xb4000071cef56418) locale list changing from [] to [en-US]
+11-25 23:41:51.985   505   950 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:52.077  1165  1165 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+11-25 23:41:52.082  6046  6046 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-25 23:41:52.157   669   830 I ImeTracker: com.google.android.apps.nexuslauncher:2dde0dff: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-25 23:41:52.215  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+11-25 23:41:52.217  1165  1165 D RecentsView: onTaskRemoved: 29, not handling task stack changes
+11-25 23:41:52.218   669   781 I ImeTracker: system_server:908f8ab7: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-25 23:41:52.218  1165  1165 D RecentsView: onTaskRemoved: 29, not handling task stack changes
+11-25 23:41:52.225  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-25 23:41:52.226  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-25 23:41:52.226  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-25 23:41:52.229   985   985 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at asx.p(PG:6)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at axb.b(PG:13)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at nco.v(PG:13)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-25 23:41:52.229  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-25 23:41:52.232  1165  1165 W SplitSelectStateCtor: Missing session instanceIds
+11-25 23:41:52.232  1165  1165 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-25 23:41:52.240   669   706 I ImeTracker: system_server:908f8ab7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-25 23:41:52.254  1567  1567 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [kig->jjs] takes 25ms
+11-25 23:41:52.258  6008  6008 I xample.todolist: AssetManager2(0xb4000071cef1fc38) locale list changing from [] to [en-US]
+11-25 23:41:52.262  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: PRE_ON_CREATE
+11-25 23:41:52.262  6008  6008 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-25 23:41:52.262  6008  6008 D Module3Lifecycle: onCreate
+11-25 23:41:52.264  6046  6046 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@46fb6ec
+11-25 23:41:52.265  6046  6046 D ViewRootImpl: Skipping stats log for color mode
+11-25 23:41:52.279  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: CREATED
+11-25 23:41:52.279  6008  6008 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.todolist.MainActivity@fc475fe
+11-25 23:41:52.280  6008  6008 D Module3Lifecycle: onStart
+11-25 23:41:52.280  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: STARTED
+11-25 23:41:52.281  6008  6008 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.todolist.MainActivity@fc475fe
+11-25 23:41:52.287  6008  6008 D Module3Lifecycle: onResume
+11-25 23:41:52.288  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: RESUMED
+11-25 23:41:52.290  6008  6008 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.todolist.MainActivity@fc475fe
+11-25 23:41:52.501  1165  1165 D InsetsController: hide(ime(), fromIme=false)
+11-25 23:41:52.501  1165  1165 I ImeTracker: com.google.android.apps.nexuslauncher:2dde0dff: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-25 23:41:52.565   573   652 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:41:52.587  1165  1165 D RecentsView: onTaskRemoved: 30, not handling task stack changes
+11-25 23:41:52.587  1165  1165 D RecentsView: onTaskRemoved: 30, not handling task stack changes
+11-25 23:41:52.591  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 47483, 511363573, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+11-25 23:41:52.591  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 47483, 511363573, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+11-25 23:41:52.592  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 47585, 442863413, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+11-25 23:41:52.592  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 47585, 442863413, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+11-25 23:41:52.648   669   703 I ActivityTaskManager: Displayed com.example.todolist/.MainActivity for user 0: +836ms
+11-25 23:41:52.662   985  1056 E WindowManager: Couldn't add view: android.widget.FrameLayout{ac037 V.E...... ......I. 0,0-0,0}
+11-25 23:41:52.662   985  1056 E WindowManager: android.view.WindowManager$BadTokenException: Unable to add window -- window android.view.ViewRootImpl$W@8e6f936 has already been added
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.view.ViewRootImpl.setView(ViewRootImpl.java:1701)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.view.WindowManagerGlobal.addView(WindowManagerGlobal.java:490)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at com.android.wm.shell.startingsurface.SplashscreenWindowCreator.addWindow(go/retraceme 6d4e4b2a35d233733000ed5bf75c29b84dbc0072b87564180652d1c86f3f7342:38)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at com.android.wm.shell.startingsurface.StartingWindowController$$ExternalSyntheticLambda3.run(go/retraceme 6d4e4b2a35d233733000ed5bf75c29b84dbc0072b87564180652d1c86f3f7342:1257)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.os.Handler.handleCallback(Handler.java:995)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.os.Looper.loop(Looper.java:338)
+11-25 23:41:52.662   985  1056 E WindowManager: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+11-25 23:41:52.704   985  5299 I HWUI    : Davey! duration=760ms; Flags=0, FrameTimelineVsyncId=47505, IntendedVsync=700252609218, Vsync=700852609194, InputEventId=0, HandleInputStart=700869395125, AnimationStart=700869395459, PerformTraversalsStart=700869718334, DrawStart=700869746334, FrameDeadline=701219275846, FrameStartTime=700864461209, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=700869923667, SyncStart=701192945542, IssueDrawCommandsStart=701193003334, SwapBuffers=701288714584, FrameCompleted=701335961834, DequeueBufferDuration=2625, QueueBufferDuration=130750, GpuCompleted=701335961834, SwapBuffersCompleted=701289276792, DisplayPresentTime=0, CommandSubmissionCompleted=701288714584,
+11-25 23:41:53.163   669   830 I ImeTracker: com.example.todolist:2cc366cb: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-25 23:41:53.167  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+11-25 23:41:53.168   669   967 I ImeTracker: system_server:31e497f: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-25 23:41:53.171  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-25 23:41:53.172  6008  6008 D InsetsController: hide(ime(), fromIme=false)
+11-25 23:41:53.172  6008  6008 I ImeTracker: com.example.todolist:2cc366cb: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-25 23:41:53.172   669   706 I ImeTracker: system_server:31e497f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-25 23:41:53.173  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.example.todolist, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-25 23:41:53.174  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at asx.p(PG:6)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at axb.b(PG:13)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at nco.v(PG:13)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-25 23:41:53.175  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-25 23:41:53.449   669   799 I system_server: AssetManager2(0xb4000071cefb3078) locale list changing from [] to [en-US]
+11-25 23:41:53.514  1165  1165 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-25 23:41:53.534  1165  1165 D BaseDepthController: setSurface:
+11-25 23:41:53.534  1165  1165 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-25 23:41:53.534  1165  1165 D BaseDepthController: 	mBaseSurface: null
+11-25 23:41:53.534  1165  1165 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-25 23:41:53.535  1165  1165 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-25 23:41:53.535  1165  1165 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+11-25 23:41:53.535  1165  1165 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+11-25 23:41:53.535  1165  1165 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+11-25 23:41:53.535  1165  1165 D StatsLog: LAUNCHER_ONSTOP
+11-25 23:41:53.536  1165  1165 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-25 23:41:53.536  1165  1165 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-25 23:41:53.547  1165  1165 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-25 23:41:53.613  6008  6008 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-25 23:41:53.613  6008  6008 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-25 23:41:53.855  6091  6091 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+11-25 23:41:53.955  2450  2474 I artd    : GetBestInfo: odex next to the dex file (/product/priv-app/PrebuiltGmsCore/oat/arm64/PrebuiltGmsCore.odex) is kOatUpToDate with filter 'verify' executable 'false'
+11-25 23:41:53.963  2450  2474 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/6A92237061178548AFBE58EEE2E20B8F52A34F6A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+11-25 23:41:53.964  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+11-25 23:41:53.964  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+11-25 23:41:53.965  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_264010405100400.apk has no usable artifacts
+11-25 23:41:53.965  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+11-25 23:41:53.966  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-Appsearch.optional_252635100400.apk has no usable artifacts
+11-25 23:41:53.966  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+11-25 23:41:53.967  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitBarcodeUi.optional_252635100400.apk has no usable artifacts
+11-25 23:41:53.993  1165  1165 E FrameTracker: force finish cuj, time out: J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed App frame:JANK_APPLICATION, 42805, 404395638, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 42915, 346957609, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 42915, 346957609, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed App frame:JANK_APPLICATION, 42924, 284279280, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 42983, 155143288, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 42983, 155143288, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 42991, 157307873, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:53.994  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 42991, 157307873, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48111, 367088928, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48111, 367088928, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48272, 129325147, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48272, 129325147, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48311, 52551360, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48311, 52551360, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48319, 100569111, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48319, 100569111, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48341, 163384237, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48341, 163384237, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48363, 206033904, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48363, 206033904, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48393, 300785531, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48393, 300785531, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed App frame:UNKNOWN: 3, 48410, 263963701, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:UNKNOWN: 3, 48410, 263963701, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.150  1165  1165 W FrameTracker: Missed SF frame:JANK_COMPOSER, 48425, 199112995, CUJ=J<TASKBAR_COLLAPSE::Home to App>
+11-25 23:41:54.194   669   690 I system_server: NativeAlloc concurrent mark compact GC freed 7712KB AllocSpace bytes, 5(100KB) LOS objects, 45% free, 29MB/53MB, paused 859us,1.283ms total 180.312ms
+11-25 23:41:54.196   669   692 W System  : A resource failed to call release.
+11-25 23:41:54.197   669   692 W System  : A resource failed to call release.
+11-25 23:41:54.197   669   692 W System  : A resource failed to call release.
+11-25 23:41:54.618   669  2014 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c0209b94 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-25 23:41:54.627  6008  6008 D Module3Lifecycle: onPause
+11-25 23:41:54.628  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: PAUSED
+11-25 23:41:54.628  6008  6008 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.example.todolist.MainActivity@fc475fe
+11-25 23:41:54.633  6046  6062 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-25 23:41:54.634  6046  6062 I EGL_emulation: Opening libGLESv2_emulation.so
+11-25 23:41:54.653  6046  6062 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-25 23:41:54.653  6046  6062 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-25 23:41:54.671   505   505 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:54.682   505   542 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:54.772   985  1032 I ndroid.systemui: AssetManager2(0xb4000071cef547f8) locale list changing from [] to [en-US]
+11-25 23:41:54.854   985  1032 I ndroid.systemui: AssetManager2(0xb4000071cef5d498) locale list changing from [] to [en-US]
+11-25 23:41:54.915  1165  1175 W System  : A resource failed to call release.
+11-25 23:41:54.915  1165  1175 W System  : A resource failed to call release.
+11-25 23:41:54.915  1165  1175 W System  : A resource failed to call release.
+11-25 23:41:54.981   669   703 I ActivityTaskManager: Displayed com.example.todolist.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +357ms
+11-25 23:41:54.983   505   950 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:55.008  1165  1165 D StatsLog: LAUNCHER_ONRESUME
+11-25 23:41:55.015  1165  1237 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+11-25 23:41:55.020  1165  1165 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+11-25 23:41:55.031  1684  1986 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-25 23:41:55.031  1684  1986 I AiAiEcho: EchoTargets:
+11-25 23:41:55.031  1684  1986 I AiAiEcho: Filtered by AiAi flag check:
+11-25 23:41:55.031  1684  1986 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-25 23:41:55.031  1684  1986 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-25 23:41:55.031  1684  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-25 23:41:55.050  1165  1165 D BaseDepthController: setSurface:
+11-25 23:41:55.050  1165  1165 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-25 23:41:55.050  1165  1165 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x13421b6
+11-25 23:41:55.417  1165  1165 D SsBaseTemplateCard: No text view can be set up
+11-25 23:41:55.418  1165  1165 D SsBaseTemplateCard: Passed-in item info is null
+11-25 23:41:55.418  1165  1165 D SsBaseTemplateCard: Passed-in item info is null
+11-25 23:41:55.418  1165  1165 D SsBaseTemplateCard: Passed-in item info is null
+11-25 23:41:55.418  1165  1165 I SsBaseTemplateCard: Secondary card pane is null
+11-25 23:41:55.479  6008  6008 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-25 23:41:55.515   573   652 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:41:55.637  6008  6029 D HWUI    : endAllActiveAnimators on 0xb40000706ef51d70 (UnprojectedRipple) with handle 0xb40000712ef33510
+11-25 23:41:55.711  1165  1165 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+11-25 23:41:55.711  1165  1165 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:22)
+11-25 23:41:55.711  1165  1165 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:11)
+11-25 23:41:55.711  1165  1165 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:339)
+11-25 23:41:55.711  1165  1165 D b/311077782: LauncherAnimationRunner.setAnimation
+11-25 23:41:55.713  1165  1165 I s.nexuslauncher: AssetManager2(0xb4000071cef2ca78) locale list changing from [] to [en-US]
+11-25 23:41:55.786  6008  6008 D Module3Lifecycle: onStop
+11-25 23:41:55.786  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: STOPPED
+11-25 23:41:55.786  6008  6008 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.todolist.MainActivity@fc475fe
+11-25 23:41:55.787   985  1056 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@29b8cb3
+11-25 23:41:55.838   669   830 I ImeTracker: com.google.android.apps.nexuslauncher:46c11162: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-25 23:41:55.840  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+11-25 23:41:55.841  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-25 23:41:55.842   669   967 I ImeTracker: system_server:9f599444: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-25 23:41:55.842  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-25 23:41:55.843  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at asx.p(PG:6)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at axb.b(PG:13)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at nco.v(PG:13)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-25 23:41:55.843  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-25 23:41:55.844   669   706 I ImeTracker: system_server:9f599444: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-25 23:41:55.849  6008  6008 D Module3Lifecycle: onDestroy
+11-25 23:41:55.850  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@fc475fe in: DESTROYED
+11-25 23:41:55.851  6008  6008 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-25 23:41:55.852  6008  6008 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@b79c635
+11-25 23:41:55.855  6008  6026 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@487d576]
+11-25 23:41:55.858  6008  6008 D ViewRootImpl: Skipping stats log for color mode
+11-25 23:41:55.865  6008  6026 I TestRunner: finished: checkboxTogglesStatus(com.example.todolist.TodoUiTest)

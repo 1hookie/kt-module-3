@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-debug-50:/font_manrope.ttf.flat",
+        "source": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-main-52:/font/manrope.ttf"
+    },
+    {
+        "merged": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-debug-50:/drawable_ic_rocket.xml.flat",
+        "source": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-main-52:/drawable/ic_rocket.xml"
+    },
+    {
+        "merged": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-debug-50:/drawable_ic_planet.xml.flat",
+        "source": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-main-52:/drawable/ic_planet.xml"
+    },
+    {
+        "merged": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-debug-50:/drawable_ic_moon.xml.flat",
+        "source": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-main-52:/drawable/ic_moon.xml"
+    },
+    {
+        "merged": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-debug-50:/drawable_ic_telescope.xml.flat",
+        "source": "/Users/stepgrisin/.gradle/daemon/8.11.1/com.example.todolist.app-main-52:/drawable/ic_telescope.xml"
+    },
+    {
+        "merged": "com.example.todolist.app-debug-50:/drawable_ic_telescope.xml.flat",
+        "source": "com.example.todolist.app-main-52:/drawable/ic_telescope.xml"
+    }
+]

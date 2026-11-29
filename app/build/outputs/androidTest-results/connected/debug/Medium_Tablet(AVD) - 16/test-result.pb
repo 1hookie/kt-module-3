@@ -1,0 +1,55 @@
+
+
+emulator-5556primary 
+v
+
+TodoUiTestcom.example.todolistopensDetailsAndReturnsToList2ÖêùÿÄ≈Û∆:äêùÿ¿î˘˝B
+emulator-5556primary"ÿ
+
+logcatandroid¬
+ø/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/logcat-com.example.todolist.TodoUiTest-opensDetailsAndReturnsToList.txt"§
+
+device-infoandroidâ
+Ü/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/device-info.pb"§
+
+device-info.meminfoandroidÅ
+/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/meminfo"§
+
+device-info.cpuinfoandroidÅ
+/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/cpuinfoÃ
+w
+
+TodoUiTestcom.example.todolistdisplaysAllThreeTasksFromJson2äêùÿ¿”œÑ:èêùÿÄÌÔªB
+emulator-5556primary"Ÿ
+
+logcatandroid√
+¿/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/logcat-com.example.todolist.TodoUiTest-displaysAllThreeTasksFromJson.txt"§
+
+device-infoandroidâ
+Ü/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/device-info.pb"§
+
+device-info.meminfoandroidÅ
+/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/meminfo"§
+
+device-info.cpuinfoandroidÅ
+/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/cpuinfoº
+o
+
+TodoUiTestcom.example.todolistcheckboxTogglesStatus2èêùÿÄàﬁæ:ìêùÿ¿Ù≠ÂB
+emulator-5556primary"—
+
+logcatandroidª
+∏/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/logcat-com.example.todolist.TodoUiTest-checkboxTogglesStatus.txt"§
+
+device-infoandroidâ
+Ü/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/device-info.pb"§
+
+device-info.meminfoandroidÅ
+/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/meminfo"§
+
+device-info.cpuinfoandroidÅ
+/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/cpuinfo*â
+c
+test-results.logOcom.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriverì
+ê/Users/stepgrisin/Downloads/KotlinModule3/app/build/outputs/androidTest-results/connected/debug/Medium_Tablet(AVD) - 16/testlog/test-results.log 2
+text/plain

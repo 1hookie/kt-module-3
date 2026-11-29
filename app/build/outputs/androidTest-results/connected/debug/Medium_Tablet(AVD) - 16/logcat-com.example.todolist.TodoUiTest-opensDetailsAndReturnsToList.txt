@@ -1,0 +1,265 @@
+11-25 23:41:42.335  6008  6026 I TestRunner: started: opensDetailsAndReturnsToList(com.example.todolist.TodoUiTest)
+11-25 23:41:42.361  6008  6026 W FileTestStorage: Output properties is not supported.
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: enableTracing failed. You may need to upgrade your androidx.tracing:tracing version
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: java.lang.NoSuchMethodError: No static method forceEnableAppTracing()V in class Landroidx/tracing/Trace; or its super classes (declaration of 'androidx.tracing.Trace' appears in /data/app/~~41VrgF4A5JWluYtoCHXfKw==/com.example.todolist-qemdO9D77COByAJbrk0RPw==/base.apk!classes12.dex)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.platform.tracing.AndroidXTracer.enableTracing(AndroidXTracer.java:57)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<init>(Tracing.java:53)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<clinit>(Tracing.java:49)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule.providesTracing(BaseLayerModule.java:1)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.providesTracing(BaseLayerModule_ProvidesTracingFactory.java:1)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:1)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:2)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:1)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:2)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.DaggerBaseLayerComponent$BaseLayerComponentImpl.idlingResourceRegistry(DaggerBaseLayerComponent.java:1)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.espresso.Espresso.<clinit>(Espresso.java:3)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:88)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:82)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:363)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:295)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+11-25 23:41:42.363  6008  6026 E AndroidXTracer: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2597)
+11-25 23:41:42.364  6008  6026 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+11-25 23:41:42.368  6008  6008 D EventInjectionStrategy: Creating injection strategy with input manager.
+11-25 23:41:42.369  6008  6008 I xample.todolist: hiddenapi: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+11-25 23:41:42.370  6008  6008 I xample.todolist: hiddenapi: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+11-25 23:41:42.370  6008  6008 I xample.todolist: hiddenapi: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+11-25 23:41:42.372  6008  6008 I xample.todolist: hiddenapi: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+11-25 23:41:42.372  6008  6008 I xample.todolist: hiddenapi: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+11-25 23:41:42.372  6008  6008 I xample.todolist: hiddenapi: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+11-25 23:41:42.373  6008  6026 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@540119a]
+11-25 23:41:42.381  6008  6026 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-25 23:41:42.383  6008  6026 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+11-25 23:41:42.388   669   694 I system_server: AssetManager2(0xb4000071cefb3cf8) locale list changing from [] to [en-US]
+11-25 23:41:42.388   669   694 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@be6bc2f5 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-25 23:41:42.397   985  1056 I ndroid.systemui: AssetManager2(0xb4000071cef625d8) locale list changing from [] to [en-US]
+11-25 23:41:42.399  1165  1165 W SplitSelectStateCtor: Missing session instanceIds
+11-25 23:41:42.399  1165  1165 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-25 23:41:42.401   505   505 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:42.413   573   573 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:41:42.445  6008  6008 I xample.todolist: AssetManager2(0xb4000071cef10238) locale list changing from [] to [en-US]
+11-25 23:41:42.518  6008  6029 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-25 23:41:42.519  6008  6029 I EGL_emulation: Opening libGLESv2_emulation.so
+11-25 23:41:42.554  6008  6029 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-25 23:41:42.555  6008  6029 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-25 23:41:42.611  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: PRE_ON_CREATE
+11-25 23:41:42.611  6008  6008 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-25 23:41:42.612  6008  6008 D Module3Lifecycle: onCreate
+11-25 23:41:42.620  6008  6008 D CompatChangeReporter: Compat change id reported: 309578419; UID 10182; state: ENABLED
+11-25 23:41:42.620  6008  6008 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+11-25 23:41:42.667  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: CREATED
+11-25 23:41:42.667  6008  6008 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.todolist.MainActivity@dfc4d20
+11-25 23:41:42.673  6008  6008 D Module3Lifecycle: onStart
+11-25 23:41:42.673  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: STARTED
+11-25 23:41:42.673  6008  6008 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.todolist.MainActivity@dfc4d20
+11-25 23:41:42.696  6008  6008 D Module3Lifecycle: onResume
+11-25 23:41:42.696  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: RESUMED
+11-25 23:41:42.696  6008  6008 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.todolist.MainActivity@dfc4d20
+11-25 23:41:42.758  6008  6008 D CompatChangeReporter: Compat change id reported: 352594277; UID 10182; state: ENABLED
+11-25 23:41:42.771  6008  6008 D CompatChangeReporter: Compat change id reported: 349153669; UID 10182; state: ENABLED
+11-25 23:41:42.774  6008  6008 W HWUI    : Unknown dataspace 0
+11-25 23:41:43.350  1285  2427 I FontLog : (REDACTED) Received query %s, URI %s
+11-25 23:41:43.350  1285  2427 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-25 23:41:43.351  1285  2427 I FontLog : (REDACTED) Fetch %s end status %s
+11-25 23:41:43.361  1285  2427 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-25 23:41:43.364  1285  2427 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-25 23:41:43.728  1165  1165 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-25 23:41:43.730  1165  1165 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-25 23:41:43.840  6008  6012 I xample.todolist: Compiler allocated 5111KB to compile void android.view.ViewRootImpl.performTraversals()
+11-25 23:41:43.840  6040  6040 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+11-25 23:41:43.881  2450  2474 I artd    : GetBestInfo: odex next to the dex file (/product/priv-app/PrebuiltGmsCore/oat/arm64/PrebuiltGmsCore.odex) is kOatUpToDate with filter 'verify' executable 'false'
+11-25 23:41:43.883  2450  2474 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/6A92237061178548AFBE58EEE2E20B8F52A34F6A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+11-25 23:41:43.883  2450  2450 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+11-25 23:41:43.884  2450  2450 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+11-25 23:41:43.885  2450  2450 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_264010405100400.apk has no usable artifacts
+11-25 23:41:43.885  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+11-25 23:41:43.886  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-Appsearch.optional_252635100400.apk has no usable artifacts
+11-25 23:41:43.887  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+11-25 23:41:43.888  2450  2474 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitBarcodeUi.optional_252635100400.apk has no usable artifacts
+11-25 23:41:43.970   505   543 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10182 pid=0
+11-25 23:41:43.970   505   543 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10182 => denied (136 us)
+11-25 23:41:43.970   505   772 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10182 pid=6008
+11-25 23:41:43.970   505   772 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10182 => denied (259 us)
+11-25 23:41:43.971   505   772 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10182 pid=6008
+11-25 23:41:43.971   505   772 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10182 => denied (524 us)
+11-25 23:41:43.979   505   543 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10182 pid=0
+11-25 23:41:43.979   505   543 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10182 => denied (8686 us)
+11-25 23:41:43.985   505   772 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10182 pid=6008
+11-25 23:41:43.985   505   772 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10182 => denied (14095 us)
+11-25 23:41:43.987   505   543 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10182 pid=0
+11-25 23:41:43.987   505   543 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10182 => denied (8246 us)
+11-25 23:41:44.122   669  1116 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10182 pid=0
+11-25 23:41:44.122   669  1116 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10182 => denied (284 us)
+11-25 23:41:44.122   669  1116 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10182 pid=0
+11-25 23:41:44.122  6008  6008 I Choreographer: Skipped 47 frames!  The application may be doing too much work on its main thread.
+11-25 23:41:44.123   669  1116 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10182 => denied (257 us)
+11-25 23:41:44.123   669  1116 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10182 pid=0
+11-25 23:41:44.123   669  1116 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10182 => denied (70 us)
+11-25 23:41:44.126   669   703 I ActivityTaskManager: Displayed com.example.todolist/.MainActivity for user 0: +1s738ms
+11-25 23:41:44.159  6008  6028 I HWUI    : Davey! duration=800ms; Flags=1, FrameTimelineVsyncId=42931, IntendedVsync=691952609550, Vsync=691952609550, InputEventId=0, HandleInputStart=691963284163, AnimationStart=691963284996, PerformTraversalsStart=691963285454, DrawStart=692659286955, FrameDeadline=691969276216, FrameStartTime=691963281288, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=692667170205, SyncStart=692671292871, IssueDrawCommandsStart=692671370871, SwapBuffers=692721606038, FrameCompleted=692756808038, DequeueBufferDuration=3459, QueueBufferDuration=33342833, GpuCompleted=692756662913, SwapBuffersCompleted=692756808038, DisplayPresentTime=0, CommandSubmissionCompleted=692721606038,
+11-25 23:41:44.180   669   830 I ImeTracker: com.example.todolist:f24d9ee7: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-25 23:41:44.181  1165  1165 D BaseDepthController: setSurface:
+11-25 23:41:44.181  1165  1165 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-25 23:41:44.181  1165  1165 D BaseDepthController: 	mBaseSurface: null
+11-25 23:41:44.181  1165  1165 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-25 23:41:44.181  1165  1165 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-25 23:41:44.181  1165  1165 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+11-25 23:41:44.181  1165  1165 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+11-25 23:41:44.181  1165  1165 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+11-25 23:41:44.182  1165  1165 D StatsLog: LAUNCHER_ONSTOP
+11-25 23:41:44.182  1165  1165 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-25 23:41:44.213  6008  6008 D InsetsController: hide(ime(), fromIme=false)
+11-25 23:41:44.213  6008  6008 I ImeTracker: com.example.todolist:f24d9ee7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-25 23:41:44.263  1165  1175 W System  : A resource failed to call release.
+11-25 23:41:44.263  1165  1175 W System  : A resource failed to call release.
+11-25 23:41:44.263  1165  1175 W System  : A resource failed to call release.
+11-25 23:41:44.315   669   782 I ImeTracker: system_server:17b19af: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-25 23:41:44.317  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+11-25 23:41:44.318   669   706 I ImeTracker: system_server:17b19af: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-25 23:41:44.330  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-25 23:41:44.331  1567  1567 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.example.todolist, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-25 23:41:44.332  1567  1567 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at asx.p(PG:6)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at axb.b(PG:13)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at nco.v(PG:13)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-25 23:41:44.332  1567  1567 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-25 23:41:44.453   573   573 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:41:44.585   985  1056 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@1eb5137
+11-25 23:41:44.957  6008  6008 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-25 23:41:44.957  6008  6008 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-25 23:41:45.924   669   782 I system_server: AssetManager2(0xb4000071cef63bb8) locale list changing from [] to [en-US]
+11-25 23:41:45.924   669   782 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c0209b94 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-25 23:41:45.928   505   772 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:45.930   985  1056 I ndroid.systemui: AssetManager2(0xb4000071cef53858) locale list changing from [] to [en-US]
+11-25 23:41:45.931  6008  6008 D Module3Lifecycle: onPause
+11-25 23:41:45.931  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: PAUSED
+11-25 23:41:45.931  6008  6008 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.example.todolist.MainActivity@dfc4d20
+11-25 23:41:45.936   669   706 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c0209b94 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-25 23:41:45.939   573   573 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:41:45.958   505   505 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:45.974   448   448 D Zygote  : Forked child process 6046
+11-25 23:41:45.991  6046  6046 I e.todolist.test: Late-enabling -Xcheck:jni
+11-25 23:41:46.011  6046  6046 I e.todolist.test: Using CollectorTypeCMC GC.
+11-25 23:41:46.022   516   540 I adbd    : jdwp connection from 6046
+11-25 23:41:46.035   985  1032 I ndroid.systemui: AssetManager2(0xb4000071cef5a8d8) locale list changing from [] to [en-US]
+11-25 23:41:46.060  6046  6046 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-25 23:41:46.064   985  1032 I ndroid.systemui: AssetManager2(0xb4000071cef5abf8) locale list changing from [] to [en-US]
+11-25 23:41:46.156  6046  6046 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-25 23:41:46.160  6046  6046 D nativeloader: Configuring clns-9 for other apk /system/framework/android.test.mock.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~f1IIF5B6B1w_coBM_V1msw==/com.example.todolist.test-zT1XJl_y999Td_6_U0V9CA==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.todolist.test
+11-25 23:41:46.160  6046  6046 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-25 23:41:46.162  6046  6046 D nativeloader: Configuring clns-10 for other apk /system/framework/android.test.runner.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~f1IIF5B6B1w_coBM_V1msw==/com.example.todolist.test-zT1XJl_y999Td_6_U0V9CA==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.todolist.test
+11-25 23:41:46.198  6046  6046 D nativeloader: Configuring clns-11 for other apk /data/app/~~f1IIF5B6B1w_coBM_V1msw==/com.example.todolist.test-zT1XJl_y999Td_6_U0V9CA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~f1IIF5B6B1w_coBM_V1msw==/com.example.todolist.test-zT1XJl_y999Td_6_U0V9CA==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.todolist.test
+11-25 23:41:46.198  6046  6046 D CompatChangeReporter: Compat change id reported: 202956589; UID 10183; state: ENABLED
+11-25 23:41:46.201  6046  6046 I e.todolist.test: AssetManager2(0xb4000071cef16f98) locale list changing from [] to [en-US]
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment: Currently set values for:
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment: com.example.todolist.test is not listed in per-application setting
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment: com.example.todolist.test is not listed in ANGLE allowlist or settings, returning default
+11-25 23:41:46.212  6046  6046 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-25 23:41:46.276  6046  6046 I e.todolist.test: AssetManager2(0xb4000071cef0d998) locale list changing from [] to [en-US]
+11-25 23:41:46.281  6046  6046 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+11-25 23:41:46.345  6046  6046 D CompatChangeReporter: Compat change id reported: 279646685; UID 10183; state: ENABLED
+11-25 23:41:46.347  6046  6046 D CompatChangeReporter: Compat change id reported: 309578419; UID 10183; state: ENABLED
+11-25 23:41:46.348  6046  6046 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+11-25 23:41:46.390  6046  6046 D CompatChangeReporter: Compat change id reported: 352594277; UID 10183; state: ENABLED
+11-25 23:41:46.397  6046  6046 D CompatChangeReporter: Compat change id reported: 349153669; UID 10183; state: ENABLED
+11-25 23:41:46.406  6046  6046 W HWUI    : Unknown dataspace 0
+11-25 23:41:46.521  6046  6062 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-25 23:41:46.522  6046  6062 I EGL_emulation: Opening libGLESv2_emulation.so
+11-25 23:41:46.532  6046  6062 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-25 23:41:46.533  6046  6062 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-25 23:41:46.653  6008  6008 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-25 23:41:46.687  6008  6029 D HWUI    : endAllActiveAnimators on 0xb40000706ef2c050 (UnprojectedRipple) with handle 0xb40000712ef4a040
+11-25 23:41:46.839   505   950 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:46.872   505   772 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10183 pid=0
+11-25 23:41:46.872   505   772 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10183 => denied (181 us)
+11-25 23:41:46.874   505   772 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10183 pid=0
+11-25 23:41:46.874   505   772 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10183 => denied (1346 us)
+11-25 23:41:46.874   505   772 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10183 pid=0
+11-25 23:41:46.875   505   602 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10183 pid=6046
+11-25 23:41:46.875   505   602 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10183 => denied (299 us)
+11-25 23:41:46.875   505   772 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10183 => denied (898 us)
+11-25 23:41:46.884   505   505 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-25 23:41:46.917   669  2014 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10183 pid=0
+11-25 23:41:46.917   669  2014 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10183 => denied (396 us)
+11-25 23:41:46.918   669  2014 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10183 pid=0
+11-25 23:41:46.918   669  2014 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10183 => denied (179 us)
+11-25 23:41:46.918   669  2014 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10183 pid=0
+11-25 23:41:46.918   669  2014 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10183 => denied (53 us)
+11-25 23:41:46.944  1165  1165 D ViewRootImpl: Skipping stats log for color mode
+11-25 23:41:46.945  1165  1165 D StatsLog: LAUNCHER_ONRESUME
+11-25 23:41:46.951  1165  1165 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+11-25 23:41:46.957  6008  6008 D Module3Lifecycle: onStop
+11-25 23:41:46.957  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: STOPPED
+11-25 23:41:46.957  6008  6008 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.todolist.MainActivity@dfc4d20
+11-25 23:41:47.017  1165  1165 D BaseDepthController: setSurface:
+11-25 23:41:47.017  1165  1165 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-25 23:41:47.017  1165  1165 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x13421b6
+11-25 23:41:47.026  1165  1237 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+11-25 23:41:47.027  6008  6008 D Module3Lifecycle: onDestroy
+11-25 23:41:47.027  6008  6008 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@dfc4d20 in: DESTROYED
+11-25 23:41:47.027  6008  6008 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+11-25 23:41:47.033  1684  1986 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-25 23:41:47.034  1684  1986 I AiAiEcho: EchoTargets:
+11-25 23:41:47.034  1684  1986 I AiAiEcho: Filtered by AiAi flag check:
+11-25 23:41:47.034  1684  1986 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-25 23:41:47.034  1684  1986 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-25 23:41:47.034  1684  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-25 23:41:47.037  6008  6008 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@487d5da
+11-25 23:41:47.038  6008  6026 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@540119a]
+11-25 23:41:47.051  6008  6008 D ViewRootImpl: Skipping stats log for color mode
+11-25 23:41:47.102   669   782 I ImeTracker: system_server:97333ca8: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-25 23:41:47.109  6008  6026 I TestRunner: finished: opensDetailsAndReturnsToList(com.example.todolist.TodoUiTest)

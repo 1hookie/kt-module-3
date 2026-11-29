@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.todolist.TodoUiTest" tests="3" failures="0" errors="0" skipped="0" time="14.927" timestamp="2026-11-25T20:41:56" hostname="localhost">
+  <properties>
+    <property name="device" value="Medium_Tablet(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="opensDetailsAndReturnsToList" classname="com.example.todolist.TodoUiTest" time="4.83" />
+  <testcase name="displaysAllThreeTasksFromJson" classname="com.example.todolist.TodoUiTest" time="4.585" />
+  <testcase name="checkboxTogglesStatus" classname="com.example.todolist.TodoUiTest" time="4.083" />
+</testsuite>
