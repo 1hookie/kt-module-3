@@ -35,12 +35,3 @@ macOS/Linux:
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ./gradlew :app:connectedDebugAndroidTest
 ```
-
-Windows PowerShell:
-
-```powershell
-.\gradlew.bat :app:assembleDebug :app:testDebugUnitTest
-.\gradlew.bat :app:connectedDebugAndroidTest
-```
-
-Для UI-тестов требуется запущенный эмулятор или подключённое устройство. После публикации репозитория на GitHub вставьте его адрес в раздел «Задание 8» отчёта.
